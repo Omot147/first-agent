@@ -1,0 +1,7 @@
+POST http://localhost:5001/generate HTTP/1.1
+Content-Type: application/json
+
+{
+    "prompt": "Use the js_executor tool to calculate the sum of all prime numbers under 1000 and log the result.",
+    "thread_id": "42"
+}
