@@ -50,7 +50,10 @@ function App() {
     }
 
     try {
-      const response = await fetch("http://localhost:5001/generate", {
+
+      const API_URL = import.meta.env.VITE_API_URL || "https://first-agent-mep8.onrender.com";
+
+      const response = await fetch(`${API_URL}/generate`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
